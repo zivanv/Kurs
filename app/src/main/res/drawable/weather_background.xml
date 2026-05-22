@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 1. Основной градиент (тёмно-синий → насыщенный фиолетовый) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:endColor="@color/bg_gradient_end"
+                android:startColor="@color/bg_gradient_start"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- 2. Верхнее правое свечение (тёплое, но приглушённое) -->
+    <item
+        android:gravity="top|end"
+        android:right="-80dp"
+        android:top="-50dp">
+        <shape android:shape="oval">
+            <size
+                android:width="280dp"
+                android:height="280dp" />
+            <solid android:color="@color/bg_glow_warm" />
+        </shape>
+    </item>
+
+    <!-- 3. Нижнее левое свечение (холодное, акцент на контраст) -->
+    <item
+        android:gravity="bottom|start"
+        android:bottom="-60dp"
+        android:left="-70dp">
+        <shape android:shape="oval">
+            <size
+                android:width="220dp"
+                android:height="220dp" />
+            <solid android:color="@color/bg_glow_cool" />
+        </shape>
+    </item>
+
+    <!-- 4. Дополнительное свечение снизу справа (мягкое, для баланса) -->
+    <item
+        android:gravity="bottom|end"
+        android:bottom="-30dp"
+        android:right="-40dp">
+        <shape android:shape="oval">
+            <size
+                android:width="160dp"
+                android:height="160dp" />
+            <solid android:color="@color/bg_glow_warm" />
+            <alpha android:alpha="0.5" />
+        </shape>
+    </item>
+</layer-list>
