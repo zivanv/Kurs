@@ -1,3 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">cursed</string>
+    <string name="app_name">SkyCast Weather</string>
+    <string name="screen_subtitle">Get accurate 5-day weather forecasts for cities worldwide. Add any city to see current conditions and detailed forecast.</string>
+    <string name="city_input_hint">Enter city name (e.g., London, Tokyo)</string>
+    <string name="add_city">Add City</string>
+    <string name="retry">Retry</string>
+    <string name="empty_title">No Cities Added Yet</string>
+    <string name="empty_subtitle">Add your first city using the search above or check your internet connection and try again.</string>
+    <string name="remove_city">Remove city</string>
+    <string name="forecast_label">5-Day Forecast</string>
+    <string name="no_forecast">No forecast data available for this location.</string>
+    <string name="city_meta_template">%1$s • %2$s</string>
+    <string name="current_weather_template">Now %1$d°C • %2$s • Wind %3$d m/s</string>
+    <string name="day_temperature_template">%1$d°C — %2$d°C</string>
+    <string name="day_extra_template">%1$d%% • up to %2$d m/s</string>
+
+    <string name="error_failed_starter_load">Unable to load weather data. Please check your internet connection and try again.</string>
+    <string name="error_enter_city_name">Please enter a city name.</string>
+    <string name="error_city_exists">This city is already in your list.</string>
+    <string name="error_failed_forecast">Failed to load weather forecast. Please try again later.</string>
+    <string name="error_missing_api_key">API key is not configured. Please check app settings.</string>
+    <string name="error_city_not_found">City "%s" not found. Please check the spelling and try again.</string>
+    <string name="error_ssl_validation">Network security error. Please check your device date and time settings.</string>
+
+    <string name="weather_clear">☀Sunny</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_fog">Foggy</string>
+    <string name="weather_drizzle">Drizzle</string>
+    <string name="weather_freezing_drizzle">Freezing drizzle</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_rain_showers">Rain showers</string>
+    <string name="weather_snow_showers">Snow showers</string>
+    <string name="weather_thunderstorm">Thunderstorm</string>
+    <string name="weather_thunderstorm_hail">Thunderstorm with hail</string>
+    <string name="weather_no_details">No details</string>
 </resources>

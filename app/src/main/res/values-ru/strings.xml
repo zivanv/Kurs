@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Прогноз погоды</string>
+    <string name="screen_subtitle">Добавляйте города вручную. Координаты получаются через Api-Ninjas, а прогноз приходит из Open-Meteo.</string>
+    <string name="city_input_hint">Введите город, например Kazan</string>
+    <string name="add_city">Добавить город</string>
+    <string name="retry">Повторить</string>
+    <string name="empty_title">Пока нет прогноза</string>
+    <string name="empty_subtitle">Добавьте первый город или повторите загрузку стартового списка.</string>
+    <string name="remove_city">Удалить город</string>
+    <string name="forecast_label">Прогноз на 5 дней</string>
+    <string name="no_forecast">Нет данных прогноза.</string>
+    <string name="city_meta_template">%1$s • %2$s</string>
+    <string name="current_weather_template">Сейчас %1$d°C, %2$s, ветер %3$d м/с</string>
+    <string name="day_temperature_template">От %1$d°C до %2$d°C</string>
+    <string name="day_extra_template">Осадки %1$d%%, ветер до %2$d м/с</string>
+    <string name="error_failed_starter_load">Не удалось загрузить стартовый список городов. Проверьте интернет и API-ключ.</string>
+    <string name="error_enter_city_name">Введите название города.</string>
+    <string name="error_city_exists">Этот город уже есть в списке.</string>
+    <string name="error_failed_forecast">Не удалось загрузить прогноз.</string>
+    <string name="error_missing_api_key">Добавьте API_NINJAS_KEY в файл .env, чтобы приложение могло определять координаты городов.</string>
+    <string name="error_city_not_found">Город \"%1$s\" не найден. Проверьте написание и попробуйте ещё раз.</string>
+    <string name="error_ssl_validation">Не удалось проверить SSL-сертификат. Проверьте дату и время устройства, затем попробуйте более новый образ Android-эмулятора.</string>
+    <string name="weather_clear">Ясно</string>
+    <string name="weather_partly_cloudy">Переменная облачность</string>
+    <string name="weather_fog">Туман</string>
+    <string name="weather_drizzle">Морось</string>
+    <string name="weather_freezing_drizzle">Ледяная морось</string>
+    <string name="weather_rain">Дождь</string>
+    <string name="weather_freezing_rain">Ледяной дождь</string>
+    <string name="weather_snow">Снег</string>
+    <string name="weather_rain_showers">Ливень</string>
+    <string name="weather_snow_showers">Снегопад</string>
+    <string name="weather_thunderstorm">Гроза</string>
+    <string name="weather_thunderstorm_hail">Гроза с градом</string>
+    <string name="weather_no_details">Без уточнения</string>
+</resources>

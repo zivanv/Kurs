@@ -1,16 +1,29 @@
-*.iml
-.gradle
-.idea
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Gradle files
+.gradle/
+build/
+.gradle/
 local.properties
+gradle-wrapper.properties
+
+# IDE files
+.idea/
+*.iml
+*.iws
+.cxx/
+
+# Generated files
+app/build/
+captures/
+.externalNativeBuild/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# API keys
+.env
+secrets.properties
+
+# Keystore files
+*.jks
+*.keystore

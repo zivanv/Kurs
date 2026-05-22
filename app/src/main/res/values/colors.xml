@@ -2,4 +2,22 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="bg_gradient_start">#FFA8D8EA</color>
+    <color name="bg_gradient_end">#FF6B8DD6</color>
+    <color name="bg_glow_warm">#33FFD966</color>
+    <color name="bg_glow_cool">#26FF9F4A</color>
+    <color name="app_primary">#FF3B8D8B</color>
+    <color name="app_text_dark">#FF1A2C3E</color>
+    <color name="app_text_light">#FF6B7F8F</color>
+    <color name="surface_card">#F2FFFEF5</color>
+    <color name="surface_soft">#FFF8FBFF</color>
+    <color name="surface_stroke">#1A2C4B66</color>
+    <color name="accent_warm">#FFE8A24D</color>
+    <color name="accent_cool">#FF4A90E2</color>
+    <color name="state_error">#FFD14532</color>
+    <color name="state_success">#FF4CAF50</color>
+    <color name="state_warning">#FFFF9800</color>
+    <color name="chip_background">#FFE8F5F2</color>
+    <color name="overlay_dark">#33000000</color>
+    <color name="shadow_light">#1A000000</color>
 </resources>
